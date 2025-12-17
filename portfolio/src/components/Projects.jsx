@@ -4,11 +4,26 @@ import { projects } from "../data/projects";
 /* ---------- Tech Pill ---------- */
 function TechPill({ label }) {
   return (
-    <span className="rounded-full border border-slate-200 bg-white px-3 py-1 text-xs text-slate-600 shadow-sm dark:border-slate-800 dark:bg-slate-950 dark:text-slate-300">
+    <span
+      className="
+        group inline-flex items-center
+        rounded-full border border-slate-200 bg-white
+        px-3 py-1 text-xs font-medium text-slate-700
+        shadow-sm
+        transition-all duration-300 ease-out
+        hover:-translate-y-0.5 hover:scale-[1.03]
+        hover:border-orange-400 hover:text-orange-600
+        hover:shadow-[0_0_0_3px_rgba(249,115,22,0.18)]
+        dark:border-slate-800 dark:bg-slate-950 dark:text-slate-300
+        dark:hover:border-orange-400 dark:hover:text-orange-300
+        dark:hover:shadow-[0_0_0_3px_rgba(249,115,22,0.22)]
+      "
+    >
       {label}
     </span>
   );
 }
+
 
 /* ---------- Image Slider ---------- */
 function ImageSlider({ images = [], title }) {
@@ -29,16 +44,16 @@ function ImageSlider({ images = [], title }) {
     setIndex((i) => (i === images.length - 1 ? 0 : i + 1));
 
   return (
-    <div className="relative overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-soft dark:border-slate-800 dark:bg-slate-950">
+    <div className="group relative overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-soft dark:border-slate-800 dark:bg-slate-950">
       <img
         src={images[index]}
         alt={`${title} screenshot ${index + 1}`}
-        className="h-64 w-full object-cover md:h-80"
+        className="h-64 w-full object-cover md:h-80 transition-transform duration-500 group-hover:scale-[1.02]"
         loading="lazy"
       />
 
-      <div className="absolute inset-0 bg-black/20" />
-
+      {/* overlay only on hover */}
+      <div className="absolute inset-0 bg-black/0 transition-colors duration-300 group-hover:bg-black/40" />
 
       {images.length > 1 && (
         <>
@@ -47,41 +62,55 @@ function ImageSlider({ images = [], title }) {
             onClick={prev}
             type="button"
             aria-label="Previous image"
-            className="absolute left-4 top-1/2 -translate-y-1/2 grid h-11 w-11 place-items-center rounded-full bg-white/80 text-slate-900 shadow hover:bg-white dark:bg-slate-950/70 dark:text-white"
-            >
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
-                <path
+            className="
+              absolute left-4 top-1/2 -translate-y-1/2
+              grid h-12 w-12 place-items-center rounded-full
+              bg-black/50 text-white
+              opacity-0 scale-95
+              transition-all duration-300
+              group-hover:opacity-100 group-hover:scale-100
+              hover:bg-black/70
+            "
+          >
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+              <path
                 d="M15 18l-6-6 6-6"
                 stroke="currentColor"
                 strokeWidth="2.5"
                 strokeLinecap="round"
                 strokeLinejoin="round"
-                />
+              />
             </svg>
-            </button>
-
+          </button>
 
           {/* Next */}
           <button
             onClick={next}
             type="button"
             aria-label="Next image"
-            className="absolute right-4 top-1/2 -translate-y-1/2 grid h-11 w-11 place-items-center rounded-full bg-white/80 text-slate-900 shadow hover:bg-white dark:bg-slate-950/70 dark:text-white"
-            >
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
-                <path
+            className="
+              absolute right-4 top-1/2 -translate-y-1/2
+              grid h-12 w-12 place-items-center rounded-full
+              bg-black/50 text-white
+              opacity-0 scale-95
+              transition-all duration-300
+              group-hover:opacity-100 group-hover:scale-100
+              hover:bg-black/70
+            "
+          >
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+              <path
                 d="M9 6l6 6-6 6"
                 stroke="currentColor"
                 strokeWidth="2.5"
                 strokeLinecap="round"
                 strokeLinejoin="round"
-                />
+              />
             </svg>
-            </button>
-
+          </button>
 
           {/* Dots */}
-          <div className="absolute bottom-3 left-1/2 -translate-x-1/2 flex gap-2">
+          <div className="absolute bottom-3 left-1/2 -translate-x-1/2 flex gap-2 opacity-0 transition-opacity duration-300 group-hover:opacity-100">
             {images.map((_, i) => (
               <span
                 key={i}

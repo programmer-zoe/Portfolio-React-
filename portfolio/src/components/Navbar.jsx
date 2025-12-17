@@ -23,9 +23,24 @@ export default function Navbar({ dark, onToggleTheme }) {
               <a
                 key={l.href}
                 href={l.href}
-                className="hover:text-slate-900 dark:hover:text-white"
+                className="
+                  group relative px-1 py-2
+                  transition-all duration-300
+                  hover:-translate-y-0.5
+                  hover:text-slate-900 dark:hover:text-white
+                "
               >
-                {l.label}
+                <span className="relative z-10">{l.label}</span>
+
+                <span
+                  className="
+                    absolute left-0 -bottom-0.5 h-0.5 w-full
+                    origin-left scale-x-0
+                    bg-orange-500
+                    transition-transform duration-300
+                    group-hover:scale-x-100
+                  "
+                />
               </a>
             ))}
           </nav>
@@ -39,12 +54,7 @@ export default function Navbar({ dark, onToggleTheme }) {
             {dark ? "☀️" : "🌙"}
           </button>
 
-          <a
-            href="#contact"
-            className="hidden rounded-full bg-orange-500 px-4 py-2 text-sm font-semibold text-white shadow hover:bg-orange-600 md:inline-block"
-          >
-            Get in Touch
-          </a>
+          
         </div>
       </div>
     </header>

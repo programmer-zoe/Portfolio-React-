@@ -11,6 +11,8 @@ export const projects = [
       "/projects/login.png",
       "/projects/dashboard.png",
       "/projects/product.png",
+      "/projects/stocks.png",
+      "/projects/trading.png",
       "/projects/sales_report.png",
       "/projects/forecasting.png",
     ],
