@@ -151,23 +151,7 @@ function ProjectCard({ p, flip }) {
           ))}
         </div>
 
-        <div className="mt-5 flex items-center gap-3 text-sm">
-          <a
-            href={p.code}
-            className="grid h-10 w-10 place-items-center rounded-full border border-slate-200 bg-white shadow-sm hover:bg-slate-50 dark:border-slate-800 dark:bg-slate-950 dark:hover:bg-slate-900"
-            aria-label="Code"
-          >
-            {"</>"}
-          </a>
-
-          <a
-            href={p.live}
-            className="grid h-10 w-10 place-items-center rounded-full border border-slate-200 bg-white shadow-sm hover:bg-slate-50 dark:border-slate-800 dark:bg-slate-950 dark:hover:bg-slate-900"
-            aria-label="Live"
-          >
-            ↗
-          </a>
-        </div>
+        
       </div>
     </div>
   );

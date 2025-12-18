@@ -11,13 +11,14 @@ export const projects = [
       "/projects/login.png",
       "/projects/dashboard.png",
       "/projects/product.png",
-      "/projects/stocks.png",
+      "/projects/stock_table.png",
       "/projects/trading.png",
+      "/projects/supplier_return.png",
       "/projects/sales_report.png",
       "/projects/forecasting.png",
+      "/projects/settings.png",
     ],
-    live: "#",
-    code: "#",
+    
   },
   {
     title: "Gimme 5 - Game Web Application",
@@ -33,7 +34,6 @@ export const projects = [
       "/projects/gimme4.png",
       "/projects/gimme5.jpg",
     ],
-    live: "#",
-    code: "#",
+    
   },
 ];
