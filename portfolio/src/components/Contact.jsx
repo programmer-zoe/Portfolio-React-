@@ -139,7 +139,7 @@ export default function Contact() {
             <input
               value={form.name}
               onChange={(e) => setForm((s) => ({ ...s, name: e.target.value }))}
-              placeholder="John Doe"
+              placeholder="Your Name"
               className="mt-2 w-full rounded-xl border border-slate-200 bg-white px-4 py-3 text-sm outline-none focus:border-orange-400 dark:border-slate-800 dark:bg-slate-950 dark:text-white"
             />
 
@@ -149,7 +149,7 @@ export default function Contact() {
             <input
               value={form.email}
               onChange={(e) => setForm((s) => ({ ...s, email: e.target.value }))}
-              placeholder="john@example.com"
+              placeholder="your@email.com"
               type="email"
               className="mt-2 w-full rounded-xl border border-slate-200 bg-white px-4 py-3 text-sm outline-none focus:border-orange-400 dark:border-slate-800 dark:bg-slate-950 dark:text-white"
             />
@@ -162,7 +162,7 @@ export default function Contact() {
               onChange={(e) =>
                 setForm((s) => ({ ...s, message: e.target.value }))
               }
-              placeholder="Tell me about your project..."
+              placeholder="Your message here..."
               rows={5}
               className="mt-2 w-full resize-none rounded-xl border border-slate-200 bg-white px-4 py-3 text-sm outline-none focus:border-orange-400 dark:border-slate-800 dark:bg-slate-950 dark:text-white"
             />
