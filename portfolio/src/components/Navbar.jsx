@@ -5,6 +5,7 @@ export default function Navbar({ dark, onToggleTheme }) {
     () => [
       { label: "Home", href: "#home" },
       { label: "Projects", href: "#projects" },
+      { label: "Experience", href: "#experience" },
       { label: "Contact", href: "#contact" },
     ],
     []
