@@ -2,7 +2,14 @@ import React from "react";
 
 const experiences = [
   {
-    date: "October 2024 – Present",
+    date: "February 2026 – June 2026",
+    role: "Full Stack Developer Intern",
+    org: "RightApps Inc. – Kompra.ph",
+    desc:
+      "Completed a 5-month internship as a Full Stack Developer for Kompra.ph, contributing to the development and maintenance of a multi-vendor e-commerce platform. Built responsive user interfaces using React.js and Next.js, developed RESTful APIs with Django REST Framework, integrated backend services, and collaborated with the development team using Git and Agile workflows to deliver new features and improve application performance.",
+  },
+  {
+    date: "October 2024 – January 2026",
     role: "Project Manager (POS Inventory System)",
     org: "Cebu Technological University – Ginatilan Campus",
     desc:

@@ -151,6 +151,82 @@ function ProjectCard({ p, flip }) {
           ))}
         </div>
 
+        <div className="mt-6 flex items-center gap-4">
+          {p.github && (
+            <a
+              href={p.github}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="
+                rounded-full p-2
+                text-slate-600 dark:text-slate-300
+                transition-all duration-300 ease-out
+                hover:-translate-y-0.5 hover:scale-110
+                hover:text-orange-500
+                hover:shadow-[0_0_0_4px_rgba(249,115,22,0.18)]
+                dark:hover:text-orange-400
+                dark:hover:shadow-[0_0_0_4px_rgba(249,115,22,0.25)]
+              "
+              aria-label="GitHub Repository"
+            >
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="28"
+                height="28"
+                fill="currentColor"
+                viewBox="0 0 24 24"
+              >
+                <path d="M12 .5C5.65.5.5 5.65.5 12a11.5 11.5 0 008 10.95c.6.1.82-.26.82-.58v-2.02c-3.26.71-3.95-1.39-3.95-1.39-.55-1.39-1.34-1.76-1.34-1.76-1.1-.75.08-.74.08-.74 1.21.09 1.84 1.24 1.84 1.24 1.08 1.85 2.84 1.32 3.54 1.01.11-.79.42-1.32.76-1.63-2.6-.3-5.33-1.3-5.33-5.8 0-1.28.46-2.33 1.21-3.15-.12-.3-.52-1.52.11-3.17 0 0 .99-.32 3.25 1.2a11.2 11.2 0 015.92 0c2.26-1.52 3.25-1.2 3.25-1.2.63 1.65.23 2.87.11 3.17.75.82 1.21 1.87 1.21 3.15 0 4.51-2.73 5.49-5.34 5.79.43.37.81 1.09.81 2.2v3.27c0 .32.22.69.83.58A11.5 11.5 0 0023.5 12C23.5 5.65 18.35.5 12 .5z" />
+              </svg>
+            </a>
+          )}
+
+          {p.live && (
+            <a
+              href={p.live}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="
+                rounded-full p-2
+                text-slate-600 dark:text-slate-300
+                transition-all duration-300 ease-out
+                hover:-translate-y-0.5 hover:scale-110
+                hover:text-orange-500
+                hover:shadow-[0_0_0_4px_rgba(249,115,22,0.18)]
+                dark:hover:text-orange-400
+                dark:hover:shadow-[0_0_0_4px_rgba(249,115,22,0.25)]
+              "
+              aria-label="Live Website"
+            >
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="28"
+                height="28"
+                fill="none"
+                viewBox="0 0 24 24"
+                stroke="currentColor"
+                strokeWidth="2"
+              >
+                <path
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                  d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"
+                />
+                <path
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                  d="M15 3h6v6"
+                />
+                <path
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                  d="M10 14L21 3"
+                />
+              </svg>
+            </a>
+          )}
+        </div>
+
         
       </div>
     </div>
