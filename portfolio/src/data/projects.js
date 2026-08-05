@@ -23,6 +23,10 @@ export const projects = [
       "/projects/kompra4.png",
       "/projects/kompra5.png",
       "/projects/kompra6.png",
+      "/projects/kompra7.png",
+      "/projects/kompra8.png",
+      "/projects/kompra9.png",
+      "/projects/kompra10.png",
     ],
 
     live: "https://kompra.ph",
@@ -47,6 +51,7 @@ export const projects = [
       "/projects/forecasting.png",
       "/projects/settings.png",
     ],
+
     
   },
   {
